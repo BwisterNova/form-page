@@ -1,0 +1,137 @@
+/** {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}*/
+
+body {
+  background-color: #f4f4f4;
+  background-image: url("../images/purple bg.jpg");
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  height: 100vh;
+  margin: 0;
+  background-repeat: no-repeat;
+  font-family: Impact sans-serif;
+}
+
+.container {
+  margin: 5px;
+  background: rgba(255, 255, 255, 0.2);
+  box-shadow: 0 14px 18px rgba(0, 0, 0, 0.4);
+  padding: 10px;
+  border-radius: 6px;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px soild rgba(255, 255, 255, 0.3);
+  text-align: center;
+}
+
+form {
+  padding: 10px;
+}
+
+input {
+  padding: 10px;
+  margin: 10px;
+  width: 300px;
+  outline: none;
+  border: none;
+  border-radius: 8px;
+  background: none rgba(255, 255, 255, 0.3);
+  padding-left: 5vh;
+  font-size: 15px;
+}
+
+button {
+  border: none;
+  background-color: #8a2b8a;
+  color: white;
+  padding: 10px;
+  width: 80px;
+  border-radius: 100px;
+  cursor: pointer;
+  text-transform: uppercase;
+  margin-top: 10px;
+}
+
+button:hover {
+  background-color: blueviolet;
+}
+
+.zoomUp {
+  transition: transform 0.3s ease;
+}
+
+.zoomUp:hover {
+  transform: scale(0.93);
+}
+
+a {
+  text-decoration: none;
+  color: #8a2b8a;
+}
+
+a:hover {
+  color: #9b549b;
+}
+
+.forgotten {
+  margin: 5px;
+  font-size: 15px;
+  color: #8a2b8a;
+}
+
+.forgotten:hover {
+  color: #9b549b;
+}
+
+.icon {
+  font-size: 20px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.icon1 {
+  margin: 5px;
+  transition: transform 0.3s ease;
+}
+
+.icon1:hover {
+  transform: scale(1.3);
+  color: blueviolet;
+}
+
+.icon2 {
+  margin: 5px;
+  transition: transform 0.3s ease;
+}
+
+.icon2:hover {
+  transform: scale(1.3);
+  color: blueviolet;
+}
+
+.icon3 {
+  margin: 5px;
+  transition: transform 0.3s ease;
+}
+
+.icon3:hover {
+  transform: scale(1.3);
+  color: blueviolet;
+}
+
+.inputIcons {
+  margin-top: 0.5vh;
+}
+
+.theIcon {
+  position: relative;
+  left: 5vh;
+  top: 4px;
+  font-size: 2.5vh;
+  color: blueviolet;
+}
